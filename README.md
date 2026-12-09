@@ -22,6 +22,28 @@ I’m a software architect and the founder of Big Bwain LLC. I started 3DCDesign
 
 [Inside 3DCDesign](https://3dcdesign.com/) · [App Store](https://apps.apple.com/us/app/3dcdesign/id6621198431) · [Google Play](https://play.google.com/store/apps/details?id=com.bigbwain.BigBwain3D)
 
+<a href="https://yourwheyfitness.com/">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/the3dcoder/the3dcoder/main/assets/gallery/your-whey-fitness-compact.webp">
+    <img src="./assets/gallery/your-whey-fitness.webp" width="100%" alt="Your Whey Fitness. A phone counts down the rest between sets, and an Apple Watch is ready to log a bench press.">
+  </picture>
+</a>
+
+**Your Whey Fitness** began as the workout log I wanted as a lifter. It now helps trainers coach teams and gyms schedule classes. On a watch, log reps with the crown or bezel and feel the rest timer tap when it’s time for the next set.
+
+[Explore Your Whey Fitness](https://yourwheyfitness.com/) · [App Store](https://apps.apple.com/us/app/your-whey-fitness/id6502579669) · [Google Play](https://play.google.com/store/apps/details?id=com.bigbwain.YWFMauiSF)
+
+<a href="https://adventurecacheapp.com/">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/the3dcoder/the3dcoder/main/assets/gallery/adventure-cache-compact.webp">
+    <img src="./assets/gallery/adventure-cache.webp" width="100%" alt="Adventure Cache. The map marks caches in Detroit, and a compass points the way to River Marker Cache.">
+  </picture>
+</a>
+
+**Adventure Cache** turns a walk into a treasure hunt. Hide a cache, link clues into a trail, or walk the practice route. Version 24.0 for iPhone includes an Apple Watch app that points to nearby caches and records finds from your wrist.
+
+[Explore Adventure Cache](https://adventurecacheapp.com/) · [App Store](https://apps.apple.com/us/app/adventure-cache/id1663434228) · [Google Play](https://play.google.com/store/apps/details?id=com.bigbwain.adventurecache)
+
 <p align="center">
   <a href="https://guidlands.com/"><img src="./assets/gallery/guidlands.webp" width="398" alt="Guidlands. A pixel-art ranger at camp on Apple Watch."></a>
   <a href="https://cachepal.com/"><img src="./assets/gallery/cache-pal.webp" width="398" alt="Cache Pal. Three pixel pets beside Biscuit’s nighttime home on a round watch."></a>
@@ -31,20 +53,28 @@ I’m a software architect and the founder of Big Bwain LLC. I started 3DCDesign
 - **Cache Pal** hatches a pixel pet on your watch. Version 1.7.0 added six species, the Pal Pairs memory game, and a chapter that takes your Pal camping in the backyard. [Meet the Pals](https://cachepal.com/) · [Dec 7 App Store release](https://apps.apple.com/us/app/cache-pal/id6821260249)
 
 <p align="center">
-  <a href="https://yourwheyfitness.com/"><img src="./assets/gallery/your-whey-fitness.webp" width="398" alt="Your Whey Fitness. A workout set and its rest timer beside a chart of completed sessions."></a>
-  <a href="https://adventurecacheapp.com/"><img src="./assets/gallery/adventure-cache.webp" width="398" alt="Adventure Cache. A compass points to River Marker Cache beside the form for hiding a cache."></a>
-</p>
-
-- **Your Whey Fitness** began as the workout log I wanted as a lifter. It now helps trainers coach teams and gyms schedule classes. On a watch, log reps with the crown or bezel and feel the rest timer tap when it’s time for the next set. [Explore Your Whey Fitness](https://yourwheyfitness.com/)
-- **Adventure Cache** turns a walk into a treasure hunt. Hide a cache, link clues into a trail, or walk the practice route. Version 24.0 for iPhone includes an Apple Watch app that points to nearby caches and records finds from your wrist. [Explore Adventure Cache](https://adventurecacheapp.com/) · [App Store release](https://apps.apple.com/us/app/adventure-cache/id1663434228)
-
-<p align="center">
   <a href="https://gordiesfieldbook.com/"><img src="./assets/gallery/gordies-field-book.webp" width="398" alt="Gordie’s Field Book. A maple sugarhouse in winter beside the journal’s season totals."></a>
   <a href="https://detectordynasty.com/"><img src="./assets/gallery/detector-dynasty.webp" width="398" alt="Detector Dynasty. The Signal Book groups target readings and the Find Case displays a collection of keepers."></a>
 </p>
 
 - **Gordie’s Field Book** keeps fishing trips, hunting spots, and maple syrup seasons in one offline journal. Version 1.6.0 can turn a season’s photos, weather, and harvests into a printable book, with the option to leave favorite spots out of a shared copy. [Open the field book](https://gordiesfieldbook.com/) · [Nov 29 App Store release](https://apps.apple.com/us/app/gordies-field-book/id6832385880)
 - **Detector Dynasty** records the detector settings and target reading alongside each find. The coverage map draws your sweep in brass and fades older hunts so you can see which ground to revisit. [Explore the journal](https://detectordynasty.com/) · [Google Play release notes](https://play.google.com/store/apps/details?id=com.bigbwain.detectordynasty)
+
+<p align="center">
+  <a href="https://github.com/the3dcoder/ModelScout"><img src="./assets/gallery/model-scout.webp" width="398" alt="Model Scout. A Raspberry Pi case in the mesh inspector beside two models from the Windows library."></a>
+  <a href="https://github.com/the3dcoder/KeydialCommander/releases/tag/v1.3.0a3"><img src="./assets/gallery/keydial-commander.webp" width="398" alt="Keydial Commander. Key six is selected on the K20 controller and mapped to Ctrl+S in the Linux editor."></a>
+</p>
+
+- **Model Scout** is my Windows workbench for 3D models. Compare meshes side by side before moving duplicates. Version 0.4.1 separates filename matches from hits in folder and archive names. [Source and build instructions](https://github.com/the3dcoder/ModelScout) · [0.4.1 changes](https://github.com/the3dcoder/ModelScout/pull/2)
+- **Keydial Commander** maps the Huion K20’s 18 buttons and dial to Linux shortcuts, macros, and apps. The Ubuntu package includes a visual editor for building and switching profiles. [Ubuntu preview](https://github.com/the3dcoder/KeydialCommander/releases/tag/v1.3.0a3) · [Source](https://github.com/the3dcoder/KeydialCommander)
+
+<p align="center">
+  <a href="https://the3dcoder.com/work/ruby-moon"><img src="./assets/gallery/ruby-moon.webp" width="398" alt="Ruby Moon. The Moon and Saturn appear on the Xteink X4 e-paper reader’s Sky Tonight screen."></a>
+  <a href="https://tattoofinder.io/"><img src="./assets/gallery/tattoo-finder.webp" width="398" alt="Tattoo Finder. Two credited botanical tattoo photographs from a sample studio’s iPhone gallery."></a>
+</p>
+
+- **Ruby Moon** turns an Xteink X4 e-paper reader into a little learning device. Explore the night sky or make a pack of questions, stories, and black-and-white pictures to play together. [Download the firmware](https://github.com/the3dcoder/rubymoon-releases/releases/latest) · [Community pack workshop](https://github.com/the3dcoder/rubymoon-community)
+- **Tattoo Finder** lets you browse artists by city and style, explore flash, and talk through an idea privately. Review the studio time, price, and terms before accepting an appointment. [Explore Tattoo Finder](https://tattoofinder.io/) · [App Store](https://apps.apple.com/us/app/tattoo-finder-artists-ink/id6818415380) · [Google Play](https://play.google.com/store/apps/details?id=com.bigbwain.tattoofinder)
 
 <p align="center">
   <a href="https://play.rubetris.com/"><img src="./assets/gallery/rubetris.webp" width="398" alt="Rubetris. Debrix’s four-wall gem well and Rosette’s hexagonal puzzle board."></a>
@@ -79,13 +109,6 @@ I’m a software architect and the founder of Big Bwain LLC. I started 3DCDesign
 - **Word Tortoise** gives you six letters in a ring and all the time you need on Apple Watch. Find the hidden words on the shared daily board, or pick up the Long Road where you left off. [Play Word Tortoise](https://tortoise.wordsracer.com/)
 
 <sub>Release notes checked December 9, 2026. <a href="./assets/README.md">Gallery artwork and credits</a></sub>
-
-## Apps, open source, and hardware
-
-- **Model Scout** is my Windows workbench for 3D models. Compare meshes side by side before moving duplicates. Version 0.4.1 separates filename matches from hits in folder and archive names. [Source and build instructions](https://github.com/the3dcoder/ModelScout) · [0.4.1 changes](https://github.com/the3dcoder/ModelScout/pull/2)
-- **Keydial Commander** maps the Huion K20’s 18 buttons and dial to Linux shortcuts, macros, and apps. The Ubuntu package includes a visual editor for building and switching profiles. [Ubuntu preview](https://github.com/the3dcoder/KeydialCommander/releases/tag/v1.3.0a3) · [Source](https://github.com/the3dcoder/KeydialCommander)
-- **Ruby Moon** turns an Xteink X4 e-paper reader into a little learning device. Families can make their own packs of questions, stories, and black-and-white pictures. [Firmware releases](https://github.com/the3dcoder/rubymoon-releases/releases) · [Community pack workshop](https://github.com/the3dcoder/rubymoon-community)
-- **Tattoo Finder** connects people with tattoo artists. Browse an artist’s portfolio, talk through an idea privately, and review the appointment offer. [Explore Tattoo Finder](https://tattoofinder.io/)
 
 ## Engineering work
 
