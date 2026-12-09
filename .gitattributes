@@ -3,3 +3,4 @@
 *.svg text eol=lf
 *.txt text eol=lf
 *.png binary
+*.webp binary
