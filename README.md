@@ -23,6 +23,14 @@ I’m a software architect and the founder of Big Bwain LLC. I started 3DCDesign
 [Inside 3DCDesign](https://3dcdesign.com/) · [App Store](https://apps.apple.com/us/app/3dcdesign/id6621198431) · [Google Play](https://play.google.com/store/apps/details?id=com.bigbwain.BigBwain3D)
 
 <p align="center">
+  <a href="https://guidlands.com/"><img src="./assets/gallery/guidlands.webp" width="398" alt="Guidlands. A pixel-art ranger at camp on Apple Watch."></a>
+  <a href="https://cachepal.com/"><img src="./assets/gallery/cache-pal.webp" width="398" alt="Cache Pal. Three pixel pets beside Biscuit’s nighttime home on a round watch."></a>
+</p>
+
+- **Guidlands** is an offline RPG for Apple Watch and Wear OS. Pick a stance, fight through four encounters and a boss, then bring the loot back to camp. The 1.17.2 update fixes gear selection and rematches. [Try a fight](https://guidlands.com/) · [Dec 5 App Store release](https://apps.apple.com/us/app/guidlands-watch-adventure/id6821478706)
+- **Cache Pal** hatches a pixel pet on your watch. Version 1.7.0 added six species, the Pal Pairs memory game, and a chapter that takes your Pal camping in the backyard. [Meet the Pals](https://cachepal.com/) · [Dec 7 App Store release](https://apps.apple.com/us/app/cache-pal/id6821260249)
+
+<p align="center">
   <a href="https://yourwheyfitness.com/"><img src="./assets/gallery/your-whey-fitness.webp" width="398" alt="Your Whey Fitness. A workout set and its rest timer beside a chart of completed sessions."></a>
   <a href="https://adventurecacheapp.com/"><img src="./assets/gallery/adventure-cache.webp" width="398" alt="Adventure Cache. A compass points to River Marker Cache beside the form for hiding a cache."></a>
 </p>
@@ -39,26 +47,38 @@ I’m a software architect and the founder of Big Bwain LLC. I started 3DCDesign
 - **Detector Dynasty** records the detector settings and target reading alongside each find. The coverage map draws your sweep in brass and fades older hunts so you can see which ground to revisit. [Explore the journal](https://detectordynasty.com/) · [Google Play release notes](https://play.google.com/store/apps/details?id=com.bigbwain.detectordynasty)
 
 <p align="center">
-  <a href="https://guidlands.com/"><img src="./assets/gallery/guidlands.webp" width="398" alt="Guidlands. A pixel-art ranger at camp on Apple Watch."></a>
-  <a href="https://cachepal.com/"><img src="./assets/gallery/cache-pal.webp" width="398" alt="Cache Pal. Three pixel pets beside Biscuit’s nighttime home on a round watch."></a>
+  <a href="https://play.rubetris.com/"><img src="./assets/gallery/rubetris.webp" width="398" alt="Rubetris. Debrix’s four-wall gem well and Rosette’s hexagonal puzzle board."></a>
+  <a href="https://doodlebluff.com/"><img src="./assets/gallery/doodle-bluff.webp" width="398" alt="Doodle Bluff. A four-color sketchpad and a secret prompt to draw a koala driving a sleepy taxi."></a>
 </p>
 
-- **Guidlands** is an offline RPG for Apple Watch and Wear OS. Pick a stance, fight through four encounters and a boss, then bring the loot back to camp. The 1.17.2 update fixes gear selection and rematches. [Try a fight](https://guidlands.com/) · [Dec 5 App Store release](https://apps.apple.com/us/app/guidlands-watch-adventure/id6821478706)
-- **Cache Pal** hatches a pixel pet on your watch. Version 1.7.0 added six species, the Pal Pairs memory game, and a chapter that takes your Pal camping in the backyard. [Meet the Pals](https://cachepal.com/) · [Dec 7 App Store release](https://apps.apple.com/us/app/cache-pal/id6821260249)
+- **Rubetris** gives each of its three gem puzzles a different move. Drop pieces from four walls in Debrix, rotate trios into matches in Rosette, or stack lines in Erikade. Each has its own daily board. [Play Rubetris](https://play.rubetris.com/)
+- **Doodle Bluff** starts with a secret prompt and a quick sketch. Write a decoy caption for someone else’s drawing, vote for the real one, and see who fell for yours. [Play Doodle Bluff](https://doodlebluff.com/)
+
+<p align="center">
+  <a href="https://www.cachecreature.com/"><img src="./assets/gallery/cache-creature.webp" width="398" alt="Cache Creature. Terra, Ember, and Tide on three illustrated cards from the Practice Arena."></a>
+  <a href="https://cityjumper.io/"><img src="./assets/gallery/city-jumper.webp" width="398" alt="City Jumper. A runner’s course across the rooftops at sunset."></a>
+</p>
+
+- **Cache Creature** turns a scan into a collectible creature card. Build a three-card team and try it in an offline practice battle. The iOS 1.1 release adds collector grades and set numbers. [Visit the Practice Arena](https://www.cachecreature.com/Practice) · [App Store](https://apps.apple.com/us/app/cache-creature/id6777869543)
+- **City Jumper** sends you across eight City Rush districts, one rooftop jump at a time. Race the Daily Rush or try a course another player built in Rooftop Studio. [Run the rooftops](https://cityjumper.io/)
+
+<p align="center">
+  <a href="https://wordsracer.com/"><img src="./assets/gallery/wordsracer.webp" width="398" alt="Wordsracer. Five letter tiles beside a Word Garden board in a mobile browser."></a>
+  <a href="https://keycommand.io/"><img src="./assets/gallery/key-command.webp" width="398" alt="Key Command. A dial above four keys, with J lit green, and a timed typing passage."></a>
+</p>
+
+- **Wordsracer** gives everyone in an Arena match the same five-letter word to guess. In Word Garden, take your time finding words in a tray of six letters. [Play Wordsracer](https://wordsracer.com/)
+- **Key Command** puts a keyboard, dial, or gamepad to work. Type a passage against the clock, copy a code sample, match inputs in Control Circuit, or take your time with the daily Glyphs puzzle. [Play Key Command](https://keycommand.io/)
+
+<p align="center">
+  <a href="https://hare.wordsracer.com/"><img src="./assets/gallery/word-hare.webp" width="398" alt="Word Hare. A watch race with grouped letter keys inside a blue countdown ring."></a>
+  <a href="https://tortoise.wordsracer.com/"><img src="./assets/gallery/word-tortoise.webp" width="398" alt="Word Tortoise. Six letters surround a word in progress in the round Wear OS preview."></a>
+</p>
+
+- **Word Hare** turns five taps into a guess on Apple Watch. Each word you solve in Free Race buys you more time. In the Daily Race, chase a tortoise paced to your recent times. [Race with Word Hare](https://hare.wordsracer.com/)
+- **Word Tortoise** gives you six letters in a ring and all the time you need on Apple Watch. Find the hidden words on the shared daily board, or pick up the Long Road where you left off. [Play Word Tortoise](https://tortoise.wordsracer.com/)
 
 <sub>Release notes checked December 9, 2026. <a href="./assets/README.md">Gallery artwork and credits</a></sub>
-
-## More to play
-
-| Project | What you can play |
-| --- | --- |
-| [Rubetris](https://play.rubetris.com/) | Drop gems from four walls in Debrix, rotate trios into matches in Rosette, or stack pieces into lines in Erikade. Each has its own daily board. |
-| [Doodle Bluff](https://doodlebluff.com/) | Draw the prompt, invent a caption for someone else’s sketch, and see whose bluff fooled the room. |
-| [Cache Creature](https://www.cachecreature.com/) | Turn a scan into a creature card and build a three-card practice team offline. The iOS 1.1 release adds collector grades and set numbers. |
-| [City Jumper](https://cityjumper.io/) | Race a rooftop time trial, then build a look from the hats, scarves, and trails you’ve earned. |
-| [Wordsracer](https://wordsracer.com/) | Beat the clock in Timed Word Arena or take your time with a tray of letters in Word Garden. |
-| [Word Hare](https://hare.wordsracer.com/) · [Word Tortoise](https://tortoise.wordsracer.com/) | Two word games for the wrist. Hare gives you a ticking clock. Tortoise gives you six letters and a board you can return to tomorrow. |
-| [Key Command](https://keycommand.io/) | Try a typing sprint, solve a programming puzzle, or play Control Circuit with a keyboard, dial, or gamepad. |
 
 ## Apps, open source, and hardware
 
